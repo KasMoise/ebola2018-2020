@@ -1,0 +1,16 @@
+feature,mean_abs_shap
+cases,0.88429123
+roll_mean_3,0.6523561
+roll_mean_4,0.27806735
+roll_std_8,0.24252649
+roll_mean_8,0.14738235
+degree_cent,0.14430533
+lag_1,0.12944086
+growth,0.12231915
+lag_4,0.10120775
+between_cent,0.08819764
+roll_std_3,0.0878417
+lag_2,0.05456171
+roll_max_4,0.04342768
+roll_std_4,0.041205686
+lag_3,0.022310115

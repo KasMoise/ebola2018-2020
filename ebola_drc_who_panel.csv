@@ -1,0 +1,2205 @@
+zone,province,period_end,period_days,cases_raw,cases_clean,cases_clip
+Alimbongo,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-11-11,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-01-21,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-02-03,6.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-03-24,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-05-05,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-05-12,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-05-19,7.0,1.0,1.0,1.0
+Alimbongo,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-06-16,4.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-06-23,7.0,1.0,1.0,1.0
+Alimbongo,North Kivu,2019-06-30,7.0,1.0,1.0,1.0
+Alimbongo,North Kivu,2019-07-07,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-07-14,7.0,1.0,1.0,1.0
+Alimbongo,North Kivu,2019-07-21,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-07-28,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-08-04,7.0,1.0,1.0,1.0
+Alimbongo,North Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-08-25,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Alimbongo,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-08-12,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-08-20,8.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-08-26,6.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-09-02,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-09-09,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-09-16,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-09-23,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-10-02,9.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-10-07,5.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-10-15,8.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-10-21,6.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-10-28,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-11-04,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-11-11,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-11-19,8.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-11-26,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-12-03,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-12-10,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-12-16,6.0,0.0,0.0,0.0
+Ariwara,Ituri,2018-12-25,9.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-01-01,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-01-06,5.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-01-14,8.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-01-21,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-01-28,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-02-03,6.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-02-10,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-02-17,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-02-24,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-03-03,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-03-10,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-03-17,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-03-24,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-03-31,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-04-07,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-04-14,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-04-22,8.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-04-28,6.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-05-05,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-05-12,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-05-19,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-05-26,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-06-02,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-06-12,10.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-06-16,4.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-06-23,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-06-30,7.0,1.0,0.0,1.0
+Ariwara,Ituri,2019-07-07,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-07-14,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-07-21,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-07-28,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-08-04,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-08-11,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-08-18,7.0,-1.0,0.0,0.0
+Ariwara,Ituri,2019-08-25,7.0,1.0,1.0,1.0
+Ariwara,Ituri,2019-09-01,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-09-08,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-09-15,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-09-22,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-09-29,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-10-06,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-10-13,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-10-20,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-10-27,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-11-03,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-11-10,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-11-17,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-11-24,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-12-01,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-12-08,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-12-15,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2019-12-22,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2020-01-05,14.0,0.0,0.0,0.0
+Ariwara,Ituri,2020-01-12,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2020-01-19,7.0,0.0,0.0,0.0
+Ariwara,Ituri,2020-01-26,7.0,0.0,0.0,0.0
+Beni,North Kivu,2018-08-12,7.0,2.0,2.0,2.0
+Beni,North Kivu,2018-08-20,8.0,1.0,1.0,1.0
+Beni,North Kivu,2018-08-26,6.0,5.0,5.0,5.0
+Beni,North Kivu,2018-09-02,7.0,8.0,8.0,8.0
+Beni,North Kivu,2018-09-09,7.0,5.0,5.0,5.0
+Beni,North Kivu,2018-09-16,7.0,5.0,5.0,5.0
+Beni,North Kivu,2018-09-23,7.0,4.0,4.0,4.0
+Beni,North Kivu,2018-10-02,9.0,10.0,10.0,10.0
+Beni,North Kivu,2018-10-07,5.0,14.0,14.0,14.0
+Beni,North Kivu,2018-10-15,8.0,28.0,28.0,28.0
+Beni,North Kivu,2018-10-21,6.0,19.0,19.0,19.0
+Beni,North Kivu,2018-10-28,7.0,28.0,28.0,28.0
+Beni,North Kivu,2018-11-04,7.0,16.0,16.0,16.0
+Beni,North Kivu,2018-11-11,7.0,14.0,14.0,14.0
+Beni,North Kivu,2018-11-19,8.0,14.0,14.0,14.0
+Beni,North Kivu,2018-11-26,7.0,13.0,13.0,13.0
+Beni,North Kivu,2018-12-03,7.0,8.0,8.0,8.0
+Beni,North Kivu,2018-12-10,7.0,16.0,16.0,16.0
+Beni,North Kivu,2018-12-16,6.0,3.0,3.0,3.0
+Beni,North Kivu,2018-12-25,9.0,5.0,5.0,5.0
+Beni,North Kivu,2019-01-01,7.0,4.0,4.0,4.0
+Beni,North Kivu,2019-01-06,5.0,2.0,0.0,2.0
+Beni,North Kivu,2019-01-14,8.0,-2.0,0.0,0.0
+Beni,North Kivu,2019-01-21,7.0,1.0,1.0,1.0
+Beni,North Kivu,2019-01-28,7.0,7.0,7.0,7.0
+Beni,North Kivu,2019-02-03,6.0,1.0,1.0,1.0
+Beni,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Beni,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Beni,North Kivu,2019-02-24,7.0,1.0,1.0,1.0
+Beni,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Beni,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Beni,North Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Beni,North Kivu,2019-03-24,7.0,4.0,4.0,4.0
+Beni,North Kivu,2019-03-31,7.0,9.0,9.0,9.0
+Beni,North Kivu,2019-04-07,7.0,6.0,6.0,6.0
+Beni,North Kivu,2019-04-14,7.0,5.0,5.0,5.0
+Beni,North Kivu,2019-04-22,8.0,5.0,5.0,5.0
+Beni,North Kivu,2019-04-28,6.0,5.0,5.0,5.0
+Beni,North Kivu,2019-05-05,7.0,10.0,10.0,10.0
+Beni,North Kivu,2019-05-12,7.0,9.0,9.0,9.0
+Beni,North Kivu,2019-05-19,7.0,17.0,17.0,17.0
+Beni,North Kivu,2019-05-26,7.0,10.0,10.0,10.0
+Beni,North Kivu,2019-06-02,7.0,8.0,8.0,8.0
+Beni,North Kivu,2019-06-12,10.0,5.0,5.0,5.0
+Beni,North Kivu,2019-06-16,4.0,10.0,10.0,10.0
+Beni,North Kivu,2019-06-23,7.0,20.0,20.0,20.0
+Beni,North Kivu,2019-06-30,7.0,35.0,35.0,35.0
+Beni,North Kivu,2019-07-07,7.0,36.0,36.0,36.0
+Beni,North Kivu,2019-07-14,7.0,50.0,50.0,50.0
+Beni,North Kivu,2019-07-21,7.0,47.0,47.0,47.0
+Beni,North Kivu,2019-07-28,7.0,48.0,48.0,48.0
+Beni,North Kivu,2019-08-04,7.0,29.0,29.0,29.0
+Beni,North Kivu,2019-08-11,7.0,29.0,29.0,29.0
+Beni,North Kivu,2019-08-18,7.0,15.0,15.0,15.0
+Beni,North Kivu,2019-08-25,7.0,16.0,16.0,16.0
+Beni,North Kivu,2019-09-01,7.0,7.0,7.0,7.0
+Beni,North Kivu,2019-09-08,7.0,5.0,5.0,5.0
+Beni,North Kivu,2019-09-15,7.0,3.0,3.0,3.0
+Beni,North Kivu,2019-09-22,7.0,6.0,6.0,6.0
+Beni,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Beni,North Kivu,2019-10-06,7.0,1.0,1.0,1.0
+Beni,North Kivu,2019-10-13,7.0,1.0,1.0,1.0
+Beni,North Kivu,2019-10-20,7.0,2.0,2.0,2.0
+Beni,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Beni,North Kivu,2019-11-03,7.0,1.0,1.0,1.0
+Beni,North Kivu,2019-11-10,7.0,5.0,5.0,5.0
+Beni,North Kivu,2019-11-17,7.0,3.0,3.0,3.0
+Beni,North Kivu,2019-11-24,7.0,1.0,1.0,1.0
+Beni,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Beni,North Kivu,2019-12-08,7.0,6.0,6.0,6.0
+Beni,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Beni,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Beni,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Beni,North Kivu,2020-01-12,7.0,3.0,3.0,3.0
+Beni,North Kivu,2020-01-19,7.0,9.0,9.0,9.0
+Beni,North Kivu,2020-01-26,7.0,4.0,4.0,4.0
+Biena,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Biena,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Biena,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Biena,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Biena,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Biena,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Biena,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-11-11,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Biena,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Biena,North Kivu,2018-12-16,6.0,1.0,1.0,1.0
+Biena,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Biena,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Biena,North Kivu,2019-01-14,8.0,1.0,1.0,1.0
+Biena,North Kivu,2019-01-21,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-01-28,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-02-03,6.0,1.0,1.0,1.0
+Biena,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-03-10,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-03-24,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Biena,North Kivu,2019-04-28,6.0,1.0,1.0,1.0
+Biena,North Kivu,2019-05-05,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-05-12,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-05-19,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Biena,North Kivu,2019-06-16,4.0,3.0,3.0,3.0
+Biena,North Kivu,2019-06-23,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-06-30,7.0,2.0,2.0,2.0
+Biena,North Kivu,2019-07-07,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-07-14,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-07-21,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-07-28,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-08-04,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-08-25,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-09-08,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-09-15,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-09-22,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Biena,North Kivu,2019-12-15,7.0,1.0,1.0,1.0
+Biena,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Biena,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Biena,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Biena,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Biena,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-08-12,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-08-20,8.0,0.0,0.0,0.0
+Bunia,Ituri,2018-08-26,6.0,0.0,0.0,0.0
+Bunia,Ituri,2018-09-02,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-09-09,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-09-16,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-09-23,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-10-02,9.0,0.0,0.0,0.0
+Bunia,Ituri,2018-10-07,5.0,0.0,0.0,0.0
+Bunia,Ituri,2018-10-15,8.0,0.0,0.0,0.0
+Bunia,Ituri,2018-10-21,6.0,0.0,0.0,0.0
+Bunia,Ituri,2018-10-28,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-11-04,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-11-11,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-11-19,8.0,0.0,0.0,0.0
+Bunia,Ituri,2018-11-26,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-12-03,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-12-10,7.0,0.0,0.0,0.0
+Bunia,Ituri,2018-12-16,6.0,0.0,0.0,0.0
+Bunia,Ituri,2018-12-25,9.0,0.0,0.0,0.0
+Bunia,Ituri,2019-01-01,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-01-06,5.0,0.0,0.0,0.0
+Bunia,Ituri,2019-01-14,8.0,0.0,0.0,0.0
+Bunia,Ituri,2019-01-21,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-01-28,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-02-03,6.0,0.0,0.0,0.0
+Bunia,Ituri,2019-02-10,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-02-17,7.0,1.0,0.0,1.0
+Bunia,Ituri,2019-02-24,7.0,-1.0,0.0,0.0
+Bunia,Ituri,2019-03-03,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-03-10,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-03-17,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-03-24,7.0,1.0,1.0,1.0
+Bunia,Ituri,2019-03-31,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-04-07,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-04-14,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-04-22,8.0,0.0,0.0,0.0
+Bunia,Ituri,2019-04-28,6.0,0.0,0.0,0.0
+Bunia,Ituri,2019-05-05,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-05-12,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-05-19,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-05-26,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-06-02,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-06-12,10.0,0.0,0.0,0.0
+Bunia,Ituri,2019-06-16,4.0,1.0,1.0,1.0
+Bunia,Ituri,2019-06-23,7.0,2.0,2.0,2.0
+Bunia,Ituri,2019-06-30,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-07-07,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-07-14,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-07-21,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-07-28,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-08-04,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-08-11,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-08-18,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-08-25,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-09-01,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-09-08,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-09-15,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-09-22,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-09-29,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-10-06,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-10-13,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-10-20,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-10-27,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-11-03,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-11-10,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-11-17,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-11-24,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-12-01,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-12-08,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-12-15,7.0,0.0,0.0,0.0
+Bunia,Ituri,2019-12-22,7.0,0.0,0.0,0.0
+Bunia,Ituri,2020-01-05,14.0,0.0,0.0,0.0
+Bunia,Ituri,2020-01-12,7.0,0.0,0.0,0.0
+Bunia,Ituri,2020-01-19,7.0,0.0,0.0,0.0
+Bunia,Ituri,2020-01-26,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Butembo,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Butembo,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2018-09-09,7.0,2.0,2.0,2.0
+Butembo,North Kivu,2018-09-16,7.0,3.0,3.0,3.0
+Butembo,North Kivu,2018-09-23,7.0,1.0,1.0,1.0
+Butembo,North Kivu,2018-10-02,9.0,1.0,1.0,1.0
+Butembo,North Kivu,2018-10-07,5.0,4.0,2.0,4.0
+Butembo,North Kivu,2018-10-15,8.0,2.0,0.0,2.0
+Butembo,North Kivu,2018-10-21,6.0,3.0,0.0,3.0
+Butembo,North Kivu,2018-10-28,7.0,8.0,0.0,8.0
+Butembo,North Kivu,2018-11-04,7.0,6.0,0.0,6.0
+Butembo,North Kivu,2018-11-11,7.0,-7.0,0.0,0.0
+Butembo,North Kivu,2018-11-19,8.0,-14.0,0.0,0.0
+Butembo,North Kivu,2018-11-26,7.0,6.0,6.0,6.0
+Butembo,North Kivu,2018-12-03,7.0,1.0,1.0,1.0
+Butembo,North Kivu,2018-12-10,7.0,12.0,12.0,12.0
+Butembo,North Kivu,2018-12-16,6.0,4.0,4.0,4.0
+Butembo,North Kivu,2018-12-25,9.0,5.0,5.0,5.0
+Butembo,North Kivu,2019-01-01,7.0,4.0,4.0,4.0
+Butembo,North Kivu,2019-01-06,5.0,3.0,3.0,3.0
+Butembo,North Kivu,2019-01-14,8.0,3.0,3.0,3.0
+Butembo,North Kivu,2019-01-21,7.0,2.0,2.0,2.0
+Butembo,North Kivu,2019-01-28,7.0,2.0,2.0,2.0
+Butembo,North Kivu,2019-02-03,6.0,5.0,5.0,5.0
+Butembo,North Kivu,2019-02-10,7.0,3.0,3.0,3.0
+Butembo,North Kivu,2019-02-17,7.0,6.0,6.0,6.0
+Butembo,North Kivu,2019-02-24,7.0,9.0,9.0,9.0
+Butembo,North Kivu,2019-03-03,7.0,7.0,7.0,7.0
+Butembo,North Kivu,2019-03-10,7.0,5.0,5.0,5.0
+Butembo,North Kivu,2019-03-17,7.0,3.0,3.0,3.0
+Butembo,North Kivu,2019-03-24,7.0,6.0,6.0,6.0
+Butembo,North Kivu,2019-03-31,7.0,1.0,1.0,1.0
+Butembo,North Kivu,2019-04-07,7.0,9.0,9.0,9.0
+Butembo,North Kivu,2019-04-14,7.0,6.0,6.0,6.0
+Butembo,North Kivu,2019-04-22,8.0,15.0,15.0,15.0
+Butembo,North Kivu,2019-04-28,6.0,15.0,15.0,15.0
+Butembo,North Kivu,2019-05-05,7.0,11.0,11.0,11.0
+Butembo,North Kivu,2019-05-12,7.0,13.0,13.0,13.0
+Butembo,North Kivu,2019-05-19,7.0,20.0,20.0,20.0
+Butembo,North Kivu,2019-05-26,7.0,29.0,29.0,29.0
+Butembo,North Kivu,2019-06-02,7.0,15.0,15.0,15.0
+Butembo,North Kivu,2019-06-12,10.0,7.0,7.0,7.0
+Butembo,North Kivu,2019-06-16,4.0,3.0,3.0,3.0
+Butembo,North Kivu,2019-06-23,7.0,2.0,2.0,2.0
+Butembo,North Kivu,2019-06-30,7.0,5.0,5.0,5.0
+Butembo,North Kivu,2019-07-07,7.0,6.0,6.0,6.0
+Butembo,North Kivu,2019-07-14,7.0,1.0,1.0,1.0
+Butembo,North Kivu,2019-07-21,7.0,3.0,3.0,3.0
+Butembo,North Kivu,2019-07-28,7.0,1.0,1.0,1.0
+Butembo,North Kivu,2019-08-04,7.0,5.0,5.0,5.0
+Butembo,North Kivu,2019-08-11,7.0,5.0,5.0,5.0
+Butembo,North Kivu,2019-08-18,7.0,4.0,4.0,4.0
+Butembo,North Kivu,2019-08-25,7.0,4.0,4.0,4.0
+Butembo,North Kivu,2019-09-01,7.0,2.0,2.0,2.0
+Butembo,North Kivu,2019-09-08,7.0,6.0,5.0,6.0
+Butembo,North Kivu,2019-09-15,7.0,-1.0,0.0,0.0
+Butembo,North Kivu,2019-09-22,7.0,1.0,1.0,1.0
+Butembo,North Kivu,2019-09-29,7.0,1.0,1.0,1.0
+Butembo,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2019-10-27,7.0,2.0,2.0,2.0
+Butembo,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2019-12-22,7.0,2.0,2.0,2.0
+Butembo,North Kivu,2020-01-05,14.0,8.0,8.0,8.0
+Butembo,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Butembo,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Goma,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Goma,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Goma,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Goma,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Goma,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Goma,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-11-11,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Goma,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Goma,North Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Goma,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Goma,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Goma,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Goma,North Kivu,2019-01-21,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-02-03,6.0,0.0,0.0,0.0
+Goma,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-03-24,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Goma,North Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Goma,North Kivu,2019-05-05,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-05-12,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-05-19,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Goma,North Kivu,2019-06-16,4.0,0.0,0.0,0.0
+Goma,North Kivu,2019-06-23,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-06-30,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-07-07,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-07-14,7.0,1.0,1.0,1.0
+Goma,North Kivu,2019-07-21,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-07-28,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-08-04,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-08-25,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Goma,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Goma,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Goma,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Goma,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Goma,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-09-02,7.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-10-15,8.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2018-11-04,7.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2018-11-11,7.0,21.0,21.0,21.0
+Kalunguta,North Kivu,2018-11-19,8.0,12.0,12.0,12.0
+Kalunguta,North Kivu,2018-11-26,7.0,9.0,7.0,9.0
+Kalunguta,North Kivu,2018-12-03,7.0,2.0,0.0,2.0
+Kalunguta,North Kivu,2018-12-10,7.0,-4.0,0.0,0.0
+Kalunguta,North Kivu,2018-12-16,6.0,3.0,3.0,3.0
+Kalunguta,North Kivu,2018-12-25,9.0,3.0,3.0,3.0
+Kalunguta,North Kivu,2019-01-01,7.0,2.0,2.0,2.0
+Kalunguta,North Kivu,2019-01-06,5.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-01-21,7.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-02-03,6.0,2.0,2.0,2.0
+Kalunguta,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-02-24,7.0,2.0,2.0,2.0
+Kalunguta,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-03-10,7.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2019-03-17,7.0,3.0,3.0,3.0
+Kalunguta,North Kivu,2019-03-24,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-04-07,7.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-04-22,8.0,5.0,5.0,5.0
+Kalunguta,North Kivu,2019-04-28,6.0,5.0,5.0,5.0
+Kalunguta,North Kivu,2019-05-05,7.0,5.0,5.0,5.0
+Kalunguta,North Kivu,2019-05-12,7.0,23.0,23.0,23.0
+Kalunguta,North Kivu,2019-05-19,7.0,7.0,7.0,7.0
+Kalunguta,North Kivu,2019-05-26,7.0,9.0,9.0,9.0
+Kalunguta,North Kivu,2019-06-02,7.0,5.0,5.0,5.0
+Kalunguta,North Kivu,2019-06-12,10.0,2.0,2.0,2.0
+Kalunguta,North Kivu,2019-06-16,4.0,7.0,7.0,7.0
+Kalunguta,North Kivu,2019-06-23,7.0,5.0,5.0,5.0
+Kalunguta,North Kivu,2019-06-30,7.0,2.0,2.0,2.0
+Kalunguta,North Kivu,2019-07-07,7.0,3.0,3.0,3.0
+Kalunguta,North Kivu,2019-07-14,7.0,3.0,3.0,3.0
+Kalunguta,North Kivu,2019-07-21,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-07-28,7.0,4.0,4.0,4.0
+Kalunguta,North Kivu,2019-08-04,7.0,4.0,4.0,4.0
+Kalunguta,North Kivu,2019-08-11,7.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2019-08-18,7.0,6.0,6.0,6.0
+Kalunguta,North Kivu,2019-08-25,7.0,12.0,12.0,12.0
+Kalunguta,North Kivu,2019-09-01,7.0,10.0,10.0,10.0
+Kalunguta,North Kivu,2019-09-08,7.0,11.0,11.0,11.0
+Kalunguta,North Kivu,2019-09-15,7.0,9.0,9.0,9.0
+Kalunguta,North Kivu,2019-09-22,7.0,4.0,4.0,4.0
+Kalunguta,North Kivu,2019-09-29,7.0,2.0,2.0,2.0
+Kalunguta,North Kivu,2019-10-06,7.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2019-10-13,7.0,2.0,2.0,2.0
+Kalunguta,North Kivu,2019-10-20,7.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2019-10-27,7.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-11-10,7.0,1.0,1.0,1.0
+Kalunguta,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2020-01-05,14.0,5.0,5.0,5.0
+Kalunguta,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Kalunguta,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-11-11,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2018-11-19,8.0,26.0,26.0,26.0
+Katwa,North Kivu,2018-11-26,7.0,16.0,16.0,16.0
+Katwa,North Kivu,2018-12-03,7.0,8.0,8.0,8.0
+Katwa,North Kivu,2018-12-10,7.0,10.0,10.0,10.0
+Katwa,North Kivu,2018-12-16,6.0,9.0,9.0,9.0
+Katwa,North Kivu,2018-12-25,9.0,11.0,11.0,11.0
+Katwa,North Kivu,2019-01-01,7.0,4.0,4.0,4.0
+Katwa,North Kivu,2019-01-06,5.0,7.0,7.0,7.0
+Katwa,North Kivu,2019-01-14,8.0,23.0,23.0,23.0
+Katwa,North Kivu,2019-01-21,7.0,23.0,23.0,23.0
+Katwa,North Kivu,2019-01-28,7.0,27.0,27.0,27.0
+Katwa,North Kivu,2019-02-03,6.0,25.0,25.0,25.0
+Katwa,North Kivu,2019-02-10,7.0,23.0,23.0,23.0
+Katwa,North Kivu,2019-02-17,7.0,11.0,11.0,11.0
+Katwa,North Kivu,2019-02-24,7.0,19.0,19.0,19.0
+Katwa,North Kivu,2019-03-03,7.0,14.0,14.0,14.0
+Katwa,North Kivu,2019-03-10,7.0,12.0,12.0,12.0
+Katwa,North Kivu,2019-03-17,7.0,10.0,10.0,10.0
+Katwa,North Kivu,2019-03-24,7.0,14.0,14.0,14.0
+Katwa,North Kivu,2019-03-31,7.0,23.0,23.0,23.0
+Katwa,North Kivu,2019-04-07,7.0,29.0,29.0,29.0
+Katwa,North Kivu,2019-04-14,7.0,71.0,71.0,71.0
+Katwa,North Kivu,2019-04-22,8.0,40.0,40.0,40.0
+Katwa,North Kivu,2019-04-28,6.0,41.0,41.0,41.0
+Katwa,North Kivu,2019-05-05,7.0,40.0,40.0,40.0
+Katwa,North Kivu,2019-05-12,7.0,19.0,19.0,19.0
+Katwa,North Kivu,2019-05-19,7.0,19.0,19.0,19.0
+Katwa,North Kivu,2019-05-26,7.0,13.0,13.0,13.0
+Katwa,North Kivu,2019-06-02,7.0,16.0,16.0,16.0
+Katwa,North Kivu,2019-06-12,10.0,8.0,8.0,8.0
+Katwa,North Kivu,2019-06-16,4.0,5.0,5.0,5.0
+Katwa,North Kivu,2019-06-23,7.0,3.0,3.0,3.0
+Katwa,North Kivu,2019-06-30,7.0,1.0,1.0,1.0
+Katwa,North Kivu,2019-07-07,7.0,4.0,4.0,4.0
+Katwa,North Kivu,2019-07-14,7.0,11.0,11.0,11.0
+Katwa,North Kivu,2019-07-21,7.0,3.0,3.0,3.0
+Katwa,North Kivu,2019-07-28,7.0,1.0,1.0,1.0
+Katwa,North Kivu,2019-08-04,7.0,4.0,4.0,4.0
+Katwa,North Kivu,2019-08-11,7.0,4.0,4.0,4.0
+Katwa,North Kivu,2019-08-18,7.0,5.0,5.0,5.0
+Katwa,North Kivu,2019-08-25,7.0,14.0,14.0,14.0
+Katwa,North Kivu,2019-09-01,7.0,4.0,4.0,4.0
+Katwa,North Kivu,2019-09-08,7.0,3.0,2.0,3.0
+Katwa,North Kivu,2019-09-15,7.0,-1.0,0.0,0.0
+Katwa,North Kivu,2019-09-22,7.0,1.0,1.0,1.0
+Katwa,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-10-06,7.0,1.0,1.0,1.0
+Katwa,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2020-01-05,14.0,2.0,2.0,2.0
+Katwa,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Katwa,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-11-11,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Kayna,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-01-21,7.0,4.0,4.0,4.0
+Kayna,North Kivu,2019-01-28,7.0,1.0,1.0,1.0
+Kayna,North Kivu,2019-02-03,6.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-03-17,7.0,1.0,1.0,1.0
+Kayna,North Kivu,2019-03-24,7.0,2.0,1.0,2.0
+Kayna,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-04-14,7.0,-1.0,0.0,0.0
+Kayna,North Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-05-05,7.0,1.0,1.0,1.0
+Kayna,North Kivu,2019-05-12,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-05-19,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-06-16,4.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-06-23,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-06-30,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-07-07,7.0,1.0,1.0,1.0
+Kayna,North Kivu,2019-07-14,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-07-21,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-07-28,7.0,1.0,0.0,1.0
+Kayna,North Kivu,2019-08-04,7.0,-1.0,0.0,0.0
+Kayna,North Kivu,2019-08-11,7.0,1.0,1.0,1.0
+Kayna,North Kivu,2019-08-18,7.0,4.0,4.0,4.0
+Kayna,North Kivu,2019-08-25,7.0,8.0,8.0,8.0
+Kayna,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-09-08,7.0,3.0,3.0,3.0
+Kayna,North Kivu,2019-09-15,7.0,2.0,2.0,2.0
+Kayna,North Kivu,2019-09-22,7.0,1.0,1.0,1.0
+Kayna,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Kayna,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Kayna,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-08-12,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-08-20,8.0,0.0,0.0,0.0
+Komanda,Ituri,2018-08-26,6.0,0.0,0.0,0.0
+Komanda,Ituri,2018-09-02,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-09-09,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-09-16,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-09-23,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-10-02,9.0,1.0,1.0,1.0
+Komanda,Ituri,2018-10-07,5.0,0.0,0.0,0.0
+Komanda,Ituri,2018-10-15,8.0,0.0,0.0,0.0
+Komanda,Ituri,2018-10-21,6.0,0.0,0.0,0.0
+Komanda,Ituri,2018-10-28,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-11-04,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-11-11,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-11-19,8.0,0.0,0.0,0.0
+Komanda,Ituri,2018-11-26,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-12-03,7.0,7.0,0.0,7.0
+Komanda,Ituri,2018-12-10,7.0,0.0,0.0,0.0
+Komanda,Ituri,2018-12-16,6.0,9.0,0.0,9.0
+Komanda,Ituri,2018-12-25,9.0,11.0,0.0,11.0
+Komanda,Ituri,2019-01-01,7.0,2.0,0.0,2.0
+Komanda,Ituri,2019-01-06,5.0,-7.0,0.0,0.0
+Komanda,Ituri,2019-01-14,8.0,4.0,0.0,4.0
+Komanda,Ituri,2019-01-21,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-01-28,7.0,5.0,0.0,5.0
+Komanda,Ituri,2019-02-03,6.0,0.0,0.0,0.0
+Komanda,Ituri,2019-02-10,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-02-17,7.0,5.0,0.0,5.0
+Komanda,Ituri,2019-02-24,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-03-03,7.0,-1.0,0.0,0.0
+Komanda,Ituri,2019-03-10,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-03-17,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-03-24,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-03-31,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-04-07,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-04-14,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-04-22,8.0,0.0,0.0,0.0
+Komanda,Ituri,2019-04-28,6.0,1.0,0.0,1.0
+Komanda,Ituri,2019-05-05,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-05-12,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-05-19,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-05-26,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-06-02,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-06-12,10.0,0.0,0.0,0.0
+Komanda,Ituri,2019-06-16,4.0,1.0,0.0,1.0
+Komanda,Ituri,2019-06-23,7.0,1.0,0.0,1.0
+Komanda,Ituri,2019-06-30,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-07-07,7.0,1.0,0.0,1.0
+Komanda,Ituri,2019-07-14,7.0,-39.0,0.0,0.0
+Komanda,Ituri,2019-07-21,7.0,40.0,40.0,40.0
+Komanda,Ituri,2019-07-28,7.0,2.0,2.0,2.0
+Komanda,Ituri,2019-08-04,7.0,2.0,2.0,2.0
+Komanda,Ituri,2019-08-11,7.0,1.0,1.0,1.0
+Komanda,Ituri,2019-08-18,7.0,3.0,3.0,3.0
+Komanda,Ituri,2019-08-25,7.0,1.0,1.0,1.0
+Komanda,Ituri,2019-09-01,7.0,2.0,2.0,2.0
+Komanda,Ituri,2019-09-08,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-09-15,7.0,6.0,6.0,6.0
+Komanda,Ituri,2019-09-22,7.0,4.0,4.0,4.0
+Komanda,Ituri,2019-09-29,7.0,3.0,3.0,3.0
+Komanda,Ituri,2019-10-06,7.0,1.0,1.0,1.0
+Komanda,Ituri,2019-10-13,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-10-20,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-10-27,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-11-03,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-11-10,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-11-17,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-11-24,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-12-01,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-12-08,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-12-15,7.0,0.0,0.0,0.0
+Komanda,Ituri,2019-12-22,7.0,0.0,0.0,0.0
+Komanda,Ituri,2020-01-05,14.0,0.0,0.0,0.0
+Komanda,Ituri,2020-01-12,7.0,0.0,0.0,0.0
+Komanda,Ituri,2020-01-19,7.0,0.0,0.0,0.0
+Komanda,Ituri,2020-01-26,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-11-11,7.0,4.0,4.0,4.0
+Kyondo,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-11-26,7.0,1.0,1.0,1.0
+Kyondo,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2018-12-10,7.0,1.0,1.0,1.0
+Kyondo,North Kivu,2018-12-16,6.0,2.0,2.0,2.0
+Kyondo,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-01-06,5.0,2.0,2.0,2.0
+Kyondo,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-01-21,7.0,2.0,2.0,2.0
+Kyondo,North Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-02-03,6.0,4.0,4.0,4.0
+Kyondo,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-02-24,7.0,1.0,1.0,1.0
+Kyondo,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-03-10,7.0,1.0,0.0,1.0
+Kyondo,North Kivu,2019-03-17,7.0,1.0,0.0,1.0
+Kyondo,North Kivu,2019-03-24,7.0,-2.0,0.0,0.0
+Kyondo,North Kivu,2019-03-31,7.0,1.0,1.0,1.0
+Kyondo,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-04-22,8.0,1.0,1.0,1.0
+Kyondo,North Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-05-05,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-05-12,7.0,2.0,2.0,2.0
+Kyondo,North Kivu,2019-05-19,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-06-16,4.0,1.0,1.0,1.0
+Kyondo,North Kivu,2019-06-23,7.0,1.0,0.0,1.0
+Kyondo,North Kivu,2019-06-30,7.0,1.0,0.0,1.0
+Kyondo,North Kivu,2019-07-07,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-07-14,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-07-21,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-07-28,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-08-04,7.0,-2.0,0.0,0.0
+Kyondo,North Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-08-25,7.0,2.0,2.0,2.0
+Kyondo,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-09-08,7.0,2.0,2.0,2.0
+Kyondo,North Kivu,2019-09-15,7.0,3.0,3.0,3.0
+Kyondo,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Kyondo,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Kyondo,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-08-12,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-08-20,8.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-08-26,6.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-09-02,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-09-09,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-09-16,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-09-23,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-10-02,9.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-10-07,5.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-10-15,8.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-10-21,6.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-10-28,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-11-04,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-11-11,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-11-19,8.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-11-26,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-12-03,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-12-10,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-12-16,6.0,0.0,0.0,0.0
+Lolwa,Ituri,2018-12-25,9.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-01-01,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-01-06,5.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-01-14,8.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-01-21,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-01-28,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-02-03,6.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-02-10,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-02-17,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-02-24,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-03-03,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-03-10,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-03-17,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-03-24,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-03-31,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-04-07,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-04-14,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-04-22,8.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-04-28,6.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-05-05,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-05-12,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-05-19,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-05-26,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-06-02,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-06-12,10.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-06-16,4.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-06-23,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-06-30,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-07-07,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-07-14,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-07-21,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-07-28,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-08-04,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-08-11,7.0,1.0,1.0,1.0
+Lolwa,Ituri,2019-08-18,7.0,1.0,1.0,1.0
+Lolwa,Ituri,2019-08-25,7.0,1.0,1.0,1.0
+Lolwa,Ituri,2019-09-01,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-09-08,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-09-15,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-09-22,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-09-29,7.0,1.0,1.0,1.0
+Lolwa,Ituri,2019-10-06,7.0,1.0,1.0,1.0
+Lolwa,Ituri,2019-10-13,7.0,1.0,1.0,1.0
+Lolwa,Ituri,2019-10-20,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-10-27,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-11-03,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-11-10,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-11-17,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-11-24,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-12-01,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-12-08,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-12-15,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2019-12-22,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2020-01-05,14.0,0.0,0.0,0.0
+Lolwa,Ituri,2020-01-12,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2020-01-19,7.0,0.0,0.0,0.0
+Lolwa,Ituri,2020-01-26,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-11-11,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Lubero,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-01-21,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-02-03,6.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-03-10,7.0,1.0,1.0,1.0
+Lubero,North Kivu,2019-03-17,7.0,1.0,1.0,1.0
+Lubero,North Kivu,2019-03-24,7.0,1.0,1.0,1.0
+Lubero,North Kivu,2019-03-31,7.0,1.0,1.0,1.0
+Lubero,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-05-05,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-05-12,7.0,6.0,6.0,6.0
+Lubero,North Kivu,2019-05-19,7.0,3.0,3.0,3.0
+Lubero,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-06-16,4.0,1.0,1.0,1.0
+Lubero,North Kivu,2019-06-23,7.0,8.0,8.0,8.0
+Lubero,North Kivu,2019-06-30,7.0,6.0,6.0,6.0
+Lubero,North Kivu,2019-07-07,7.0,2.0,2.0,2.0
+Lubero,North Kivu,2019-07-14,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-07-21,7.0,1.0,1.0,1.0
+Lubero,North Kivu,2019-07-28,7.0,2.0,2.0,2.0
+Lubero,North Kivu,2019-08-04,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-08-25,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Lubero,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Lubero,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2018-08-12,7.0,11.0,11.0,11.0
+Mabalako,North Kivu,2018-08-20,8.0,37.0,36.0,37.0
+Mabalako,North Kivu,2018-08-26,6.0,3.0,0.0,3.0
+Mabalako,North Kivu,2018-09-02,7.0,1.0,0.0,1.0
+Mabalako,North Kivu,2018-09-09,7.0,1.0,0.0,1.0
+Mabalako,North Kivu,2018-09-16,7.0,2.0,0.0,2.0
+Mabalako,North Kivu,2018-09-23,7.0,1.0,0.0,1.0
+Mabalako,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Mabalako,North Kivu,2018-10-07,5.0,1.0,0.0,1.0
+Mabalako,North Kivu,2018-10-15,8.0,1.0,0.0,1.0
+Mabalako,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Mabalako,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2018-11-04,7.0,2.0,0.0,2.0
+Mabalako,North Kivu,2018-11-11,7.0,-13.0,0.0,0.0
+Mabalako,North Kivu,2018-11-19,8.0,2.0,2.0,2.0
+Mabalako,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2018-12-03,7.0,1.0,1.0,1.0
+Mabalako,North Kivu,2018-12-10,7.0,5.0,5.0,5.0
+Mabalako,North Kivu,2018-12-16,6.0,6.0,6.0,6.0
+Mabalako,North Kivu,2018-12-25,9.0,6.0,6.0,6.0
+Mabalako,North Kivu,2019-01-01,7.0,1.0,1.0,1.0
+Mabalako,North Kivu,2019-01-06,5.0,3.0,2.0,3.0
+Mabalako,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-01-21,7.0,1.0,0.0,1.0
+Mabalako,North Kivu,2019-01-28,7.0,-2.0,0.0,0.0
+Mabalako,North Kivu,2019-02-03,6.0,1.0,1.0,1.0
+Mabalako,North Kivu,2019-02-10,7.0,1.0,1.0,1.0
+Mabalako,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-03-17,7.0,1.0,0.0,1.0
+Mabalako,North Kivu,2019-03-24,7.0,-1.0,0.0,0.0
+Mabalako,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-04-07,7.0,1.0,1.0,1.0
+Mabalako,North Kivu,2019-04-14,7.0,4.0,4.0,4.0
+Mabalako,North Kivu,2019-04-22,8.0,3.0,3.0,3.0
+Mabalako,North Kivu,2019-04-28,6.0,12.0,12.0,12.0
+Mabalako,North Kivu,2019-05-05,7.0,9.0,9.0,9.0
+Mabalako,North Kivu,2019-05-12,7.0,23.0,23.0,23.0
+Mabalako,North Kivu,2019-05-19,7.0,30.0,30.0,30.0
+Mabalako,North Kivu,2019-05-26,7.0,19.0,19.0,19.0
+Mabalako,North Kivu,2019-06-02,7.0,30.0,30.0,30.0
+Mabalako,North Kivu,2019-06-12,10.0,17.0,17.0,17.0
+Mabalako,North Kivu,2019-06-16,4.0,47.0,47.0,47.0
+Mabalako,North Kivu,2019-06-23,7.0,20.0,20.0,20.0
+Mabalako,North Kivu,2019-06-30,7.0,20.0,20.0,20.0
+Mabalako,North Kivu,2019-07-07,7.0,14.0,14.0,14.0
+Mabalako,North Kivu,2019-07-14,7.0,7.0,7.0,7.0
+Mabalako,North Kivu,2019-07-21,7.0,7.0,7.0,7.0
+Mabalako,North Kivu,2019-07-28,7.0,1.0,1.0,1.0
+Mabalako,North Kivu,2019-08-04,7.0,11.0,11.0,11.0
+Mabalako,North Kivu,2019-08-11,7.0,1.0,1.0,1.0
+Mabalako,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-08-25,7.0,4.0,4.0,4.0
+Mabalako,North Kivu,2019-09-01,7.0,2.0,2.0,2.0
+Mabalako,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-09-15,7.0,2.0,2.0,2.0
+Mabalako,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Mabalako,North Kivu,2019-10-20,7.0,3.0,3.0,3.0
+Mabalako,North Kivu,2019-10-27,7.0,7.0,7.0,7.0
+Mabalako,North Kivu,2019-11-03,7.0,3.0,3.0,3.0
+Mabalako,North Kivu,2019-11-10,7.0,6.0,6.0,6.0
+Mabalako,North Kivu,2019-11-17,7.0,5.0,5.0,5.0
+Mabalako,North Kivu,2019-11-24,7.0,4.0,4.0,4.0
+Mabalako,North Kivu,2019-12-01,7.0,5.0,5.0,5.0
+Mabalako,North Kivu,2019-12-08,7.0,3.0,3.0,3.0
+Mabalako,North Kivu,2019-12-15,7.0,22.0,22.0,22.0
+Mabalako,North Kivu,2019-12-22,7.0,12.0,12.0,12.0
+Mabalako,North Kivu,2020-01-05,14.0,9.0,9.0,9.0
+Mabalako,North Kivu,2020-01-12,7.0,4.0,4.0,4.0
+Mabalako,North Kivu,2020-01-19,7.0,7.0,7.0,7.0
+Mabalako,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-08-12,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-08-20,8.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-08-26,6.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-09-02,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-09-09,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-09-16,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-09-23,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-10-02,9.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-10-07,5.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-10-15,8.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-10-21,6.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-10-28,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-11-04,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-11-11,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-11-19,8.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-11-26,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-12-03,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-12-10,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-12-16,6.0,0.0,0.0,0.0
+Mambasa,Ituri,2018-12-25,9.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-01-01,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-01-06,5.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-01-14,8.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-01-21,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-01-28,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-02-03,6.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-02-10,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-02-17,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-02-24,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-03-03,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-03-10,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-03-17,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-03-24,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-03-31,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-04-07,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-04-14,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-04-22,8.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-04-28,6.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-05-05,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-05-12,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-05-19,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-05-26,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-06-02,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-06-12,10.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-06-16,4.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-06-23,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-06-30,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-07-07,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-07-14,7.0,40.0,3.0,40.0
+Mambasa,Ituri,2019-07-21,7.0,-37.0,0.0,0.0
+Mambasa,Ituri,2019-07-28,7.0,2.0,2.0,2.0
+Mambasa,Ituri,2019-08-04,7.0,2.0,2.0,2.0
+Mambasa,Ituri,2019-08-11,7.0,8.0,8.0,8.0
+Mambasa,Ituri,2019-08-18,7.0,3.0,3.0,3.0
+Mambasa,Ituri,2019-08-25,7.0,3.0,3.0,3.0
+Mambasa,Ituri,2019-09-01,7.0,13.0,13.0,13.0
+Mambasa,Ituri,2019-09-08,7.0,7.0,7.0,7.0
+Mambasa,Ituri,2019-09-15,7.0,9.0,9.0,9.0
+Mambasa,Ituri,2019-09-22,7.0,16.0,16.0,16.0
+Mambasa,Ituri,2019-09-29,7.0,5.0,5.0,5.0
+Mambasa,Ituri,2019-10-06,7.0,3.0,3.0,3.0
+Mambasa,Ituri,2019-10-13,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-10-20,7.0,5.0,5.0,5.0
+Mambasa,Ituri,2019-10-27,7.0,1.0,1.0,1.0
+Mambasa,Ituri,2019-11-03,7.0,1.0,1.0,1.0
+Mambasa,Ituri,2019-11-10,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-11-17,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-11-24,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-12-01,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-12-08,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-12-15,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2019-12-22,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2020-01-05,14.0,4.0,4.0,4.0
+Mambasa,Ituri,2020-01-12,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2020-01-19,7.0,0.0,0.0,0.0
+Mambasa,Ituri,2020-01-26,7.0,0.0,0.0,0.0
+Mandima,Ituri,2018-08-12,7.0,1.0,1.0,1.0
+Mandima,Ituri,2018-08-20,8.0,6.0,6.0,6.0
+Mandima,Ituri,2018-08-26,6.0,0.0,0.0,0.0
+Mandima,Ituri,2018-09-02,7.0,1.0,1.0,1.0
+Mandima,Ituri,2018-09-09,7.0,1.0,1.0,1.0
+Mandima,Ituri,2018-09-16,7.0,0.0,0.0,0.0
+Mandima,Ituri,2018-09-23,7.0,0.0,0.0,0.0
+Mandima,Ituri,2018-10-02,9.0,0.0,0.0,0.0
+Mandima,Ituri,2018-10-07,5.0,0.0,0.0,0.0
+Mandima,Ituri,2018-10-15,8.0,0.0,0.0,0.0
+Mandima,Ituri,2018-10-21,6.0,0.0,0.0,0.0
+Mandima,Ituri,2018-10-28,7.0,0.0,0.0,0.0
+Mandima,Ituri,2018-11-04,7.0,0.0,0.0,0.0
+Mandima,Ituri,2018-11-11,7.0,8.0,8.0,8.0
+Mandima,Ituri,2018-11-19,8.0,0.0,0.0,0.0
+Mandima,Ituri,2018-11-26,7.0,0.0,0.0,0.0
+Mandima,Ituri,2018-12-03,7.0,0.0,0.0,0.0
+Mandima,Ituri,2018-12-10,7.0,1.0,1.0,1.0
+Mandima,Ituri,2018-12-16,6.0,0.0,0.0,0.0
+Mandima,Ituri,2018-12-25,9.0,0.0,0.0,0.0
+Mandima,Ituri,2019-01-01,7.0,0.0,0.0,0.0
+Mandima,Ituri,2019-01-06,5.0,0.0,0.0,0.0
+Mandima,Ituri,2019-01-14,8.0,0.0,0.0,0.0
+Mandima,Ituri,2019-01-21,7.0,0.0,0.0,0.0
+Mandima,Ituri,2019-01-28,7.0,0.0,0.0,0.0
+Mandima,Ituri,2019-02-03,6.0,0.0,0.0,0.0
+Mandima,Ituri,2019-02-10,7.0,0.0,0.0,0.0
+Mandima,Ituri,2019-02-17,7.0,0.0,0.0,0.0
+Mandima,Ituri,2019-02-24,7.0,0.0,0.0,0.0
+Mandima,Ituri,2019-03-03,7.0,4.0,4.0,4.0
+Mandima,Ituri,2019-03-10,7.0,3.0,3.0,3.0
+Mandima,Ituri,2019-03-17,7.0,5.0,5.0,5.0
+Mandima,Ituri,2019-03-24,7.0,9.0,9.0,9.0
+Mandima,Ituri,2019-03-31,7.0,10.0,10.0,10.0
+Mandima,Ituri,2019-04-07,7.0,10.0,10.0,10.0
+Mandima,Ituri,2019-04-14,7.0,9.0,9.0,9.0
+Mandima,Ituri,2019-04-22,8.0,8.0,8.0,8.0
+Mandima,Ituri,2019-04-28,6.0,20.0,20.0,20.0
+Mandima,Ituri,2019-05-05,7.0,15.0,15.0,15.0
+Mandima,Ituri,2019-05-12,7.0,9.0,9.0,9.0
+Mandima,Ituri,2019-05-19,7.0,8.0,8.0,8.0
+Mandima,Ituri,2019-05-26,7.0,6.0,6.0,6.0
+Mandima,Ituri,2019-06-02,7.0,4.0,4.0,4.0
+Mandima,Ituri,2019-06-12,10.0,14.0,14.0,14.0
+Mandima,Ituri,2019-06-16,4.0,8.0,8.0,8.0
+Mandima,Ituri,2019-06-23,7.0,11.0,11.0,11.0
+Mandima,Ituri,2019-06-30,7.0,2.0,2.0,2.0
+Mandima,Ituri,2019-07-07,7.0,6.0,6.0,6.0
+Mandima,Ituri,2019-07-14,7.0,2.0,2.0,2.0
+Mandima,Ituri,2019-07-21,7.0,14.0,14.0,14.0
+Mandima,Ituri,2019-07-28,7.0,14.0,14.0,14.0
+Mandima,Ituri,2019-08-04,7.0,24.0,24.0,24.0
+Mandima,Ituri,2019-08-11,7.0,11.0,11.0,11.0
+Mandima,Ituri,2019-08-18,7.0,7.0,7.0,7.0
+Mandima,Ituri,2019-08-25,7.0,9.0,9.0,9.0
+Mandima,Ituri,2019-09-01,7.0,8.0,8.0,8.0
+Mandima,Ituri,2019-09-08,7.0,6.0,6.0,6.0
+Mandima,Ituri,2019-09-15,7.0,14.0,14.0,14.0
+Mandima,Ituri,2019-09-22,7.0,5.0,5.0,5.0
+Mandima,Ituri,2019-09-29,7.0,6.0,6.0,6.0
+Mandima,Ituri,2019-10-06,7.0,6.0,6.0,6.0
+Mandima,Ituri,2019-10-13,7.0,9.0,9.0,9.0
+Mandima,Ituri,2019-10-20,7.0,12.0,12.0,12.0
+Mandima,Ituri,2019-10-27,7.0,10.0,10.0,10.0
+Mandima,Ituri,2019-11-03,7.0,5.0,5.0,5.0
+Mandima,Ituri,2019-11-10,7.0,1.0,1.0,1.0
+Mandima,Ituri,2019-11-17,7.0,0.0,0.0,0.0
+Mandima,Ituri,2019-11-24,7.0,1.0,1.0,1.0
+Mandima,Ituri,2019-12-01,7.0,5.0,5.0,5.0
+Mandima,Ituri,2019-12-08,7.0,1.0,1.0,1.0
+Mandima,Ituri,2019-12-15,7.0,1.0,1.0,1.0
+Mandima,Ituri,2019-12-22,7.0,0.0,0.0,0.0
+Mandima,Ituri,2020-01-05,14.0,0.0,0.0,0.0
+Mandima,Ituri,2020-01-12,7.0,0.0,0.0,0.0
+Mandima,Ituri,2020-01-19,7.0,0.0,0.0,0.0
+Mandima,Ituri,2020-01-26,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-11-11,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-01-14,8.0,1.0,1.0,1.0
+Manguredjipa,North Kivu,2019-01-21,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-01-28,7.0,3.0,3.0,3.0
+Manguredjipa,North Kivu,2019-02-03,6.0,1.0,1.0,1.0
+Manguredjipa,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-03-24,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-05-05,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-05-12,7.0,5.0,5.0,5.0
+Manguredjipa,North Kivu,2019-05-19,7.0,1.0,1.0,1.0
+Manguredjipa,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-06-02,7.0,1.0,1.0,1.0
+Manguredjipa,North Kivu,2019-06-12,10.0,2.0,2.0,2.0
+Manguredjipa,North Kivu,2019-06-16,4.0,1.0,1.0,1.0
+Manguredjipa,North Kivu,2019-06-23,7.0,1.0,1.0,1.0
+Manguredjipa,North Kivu,2019-06-30,7.0,1.0,1.0,1.0
+Manguredjipa,North Kivu,2019-07-07,7.0,1.0,1.0,1.0
+Manguredjipa,North Kivu,2019-07-14,7.0,1.0,0.0,1.0
+Manguredjipa,North Kivu,2019-07-21,7.0,1.0,0.0,1.0
+Manguredjipa,North Kivu,2019-07-28,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-08-04,7.0,-2.0,0.0,0.0
+Manguredjipa,North Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-08-25,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Manguredjipa,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-09-09,7.0,1.0,1.0,1.0
+Masereka,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-10-15,8.0,3.0,3.0,3.0
+Masereka,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-11-11,7.0,3.0,3.0,3.0
+Masereka,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-12-03,7.0,1.0,1.0,1.0
+Masereka,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Masereka,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-01-21,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-02-03,6.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-02-10,7.0,1.0,1.0,1.0
+Masereka,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-03-10,7.0,2.0,2.0,2.0
+Masereka,North Kivu,2019-03-17,7.0,6.0,6.0,6.0
+Masereka,North Kivu,2019-03-24,7.0,12.0,12.0,12.0
+Masereka,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-04-14,7.0,1.0,1.0,1.0
+Masereka,North Kivu,2019-04-22,8.0,4.0,4.0,4.0
+Masereka,North Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-05-05,7.0,1.0,1.0,1.0
+Masereka,North Kivu,2019-05-12,7.0,4.0,4.0,4.0
+Masereka,North Kivu,2019-05-19,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-05-26,7.0,1.0,1.0,1.0
+Masereka,North Kivu,2019-06-02,7.0,4.0,4.0,4.0
+Masereka,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-06-16,4.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-06-23,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-06-30,7.0,8.0,8.0,8.0
+Masereka,North Kivu,2019-07-07,7.0,1.0,1.0,1.0
+Masereka,North Kivu,2019-07-14,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-07-21,7.0,1.0,1.0,1.0
+Masereka,North Kivu,2019-07-28,7.0,1.0,1.0,1.0
+Masereka,North Kivu,2019-08-04,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-08-25,7.0,1.0,1.0,1.0
+Masereka,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Masereka,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Masereka,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-11-11,7.0,2.0,2.0,2.0
+Musienene,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2018-12-16,6.0,1.0,1.0,1.0
+Musienene,North Kivu,2018-12-25,9.0,1.0,1.0,1.0
+Musienene,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-01-14,8.0,1.0,1.0,1.0
+Musienene,North Kivu,2019-01-21,7.0,1.0,1.0,1.0
+Musienene,North Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-02-03,6.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-03-24,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-03-31,7.0,1.0,1.0,1.0
+Musienene,North Kivu,2019-04-07,7.0,1.0,0.0,1.0
+Musienene,North Kivu,2019-04-14,7.0,-1.0,0.0,0.0
+Musienene,North Kivu,2019-04-22,8.0,2.0,2.0,2.0
+Musienene,North Kivu,2019-04-28,6.0,11.0,11.0,11.0
+Musienene,North Kivu,2019-05-05,7.0,12.0,12.0,12.0
+Musienene,North Kivu,2019-05-12,7.0,6.0,6.0,6.0
+Musienene,North Kivu,2019-05-19,7.0,13.0,13.0,13.0
+Musienene,North Kivu,2019-05-26,7.0,4.0,4.0,4.0
+Musienene,North Kivu,2019-06-02,7.0,3.0,3.0,3.0
+Musienene,North Kivu,2019-06-12,10.0,7.0,7.0,7.0
+Musienene,North Kivu,2019-06-16,4.0,2.0,2.0,2.0
+Musienene,North Kivu,2019-06-23,7.0,2.0,2.0,2.0
+Musienene,North Kivu,2019-06-30,7.0,2.0,2.0,2.0
+Musienene,North Kivu,2019-07-07,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-07-14,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-07-21,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-07-28,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-08-04,7.0,2.0,2.0,2.0
+Musienene,North Kivu,2019-08-11,7.0,2.0,2.0,2.0
+Musienene,North Kivu,2019-08-18,7.0,3.0,3.0,3.0
+Musienene,North Kivu,2019-08-25,7.0,3.0,3.0,3.0
+Musienene,North Kivu,2019-09-01,7.0,3.0,3.0,3.0
+Musienene,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Musienene,North Kivu,2020-01-12,7.0,1.0,1.0,1.0
+Musienene,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Musienene,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-11-11,7.0,1.0,1.0,1.0
+Mutwanga,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-11-26,7.0,1.0,1.0,1.0
+Mutwanga,North Kivu,2018-12-03,7.0,1.0,1.0,1.0
+Mutwanga,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-01-21,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-02-03,6.0,1.0,1.0,1.0
+Mutwanga,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-03-24,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-04-28,6.0,1.0,1.0,1.0
+Mutwanga,North Kivu,2019-05-05,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-05-12,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-05-19,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-06-16,4.0,3.0,3.0,3.0
+Mutwanga,North Kivu,2019-06-23,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-06-30,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-07-07,7.0,2.0,2.0,2.0
+Mutwanga,North Kivu,2019-07-14,7.0,1.0,1.0,1.0
+Mutwanga,North Kivu,2019-07-21,7.0,2.0,2.0,2.0
+Mutwanga,North Kivu,2019-07-28,7.0,1.0,1.0,1.0
+Mutwanga,North Kivu,2019-08-04,7.0,2.0,2.0,2.0
+Mutwanga,North Kivu,2019-08-11,7.0,2.0,2.0,2.0
+Mutwanga,North Kivu,2019-08-18,7.0,2.0,2.0,2.0
+Mutwanga,North Kivu,2019-08-25,7.0,5.0,5.0,5.0
+Mutwanga,North Kivu,2019-09-01,7.0,6.0,6.0,6.0
+Mutwanga,North Kivu,2019-09-08,7.0,1.0,1.0,1.0
+Mutwanga,North Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Mutwanga,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-11-11,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Mwenga,South Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-01-21,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-02-03,6.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-03-24,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-05-05,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-05-12,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-05-19,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-06-16,4.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-06-23,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-06-30,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-07-07,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-07-14,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-07-21,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-07-28,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-08-04,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-08-18,7.0,3.0,3.0,3.0
+Mwenga,South Kivu,2019-08-25,7.0,1.0,1.0,1.0
+Mwenga,South Kivu,2019-09-01,7.0,2.0,2.0,2.0
+Mwenga,South Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Mwenga,South Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Mwenga,South Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-08-12,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-08-20,8.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-08-26,6.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-09-02,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-09-09,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-09-16,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-09-23,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-10-02,9.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-10-07,5.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-10-15,8.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-10-21,6.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-10-28,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-11-04,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-11-11,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-11-19,8.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-11-26,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-12-03,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-12-10,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-12-16,6.0,0.0,0.0,0.0
+Nyankunde,Ituri,2018-12-25,9.0,1.0,1.0,1.0
+Nyankunde,Ituri,2019-01-01,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-01-06,5.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-01-14,8.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-01-21,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-01-28,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-02-03,6.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-02-10,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-02-17,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-02-24,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-03-03,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-03-10,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-03-17,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-03-24,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-03-31,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-04-07,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-04-14,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-04-22,8.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-04-28,6.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-05-05,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-05-12,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-05-19,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-05-26,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-06-02,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-06-12,10.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-06-16,4.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-06-23,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-06-30,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-07-07,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-07-14,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-07-21,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-07-28,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-08-04,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-08-11,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-08-18,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-08-25,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-09-01,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-09-08,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-09-15,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-09-22,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-09-29,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-10-06,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-10-13,7.0,1.0,1.0,1.0
+Nyankunde,Ituri,2019-10-20,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-10-27,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-11-03,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-11-10,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-11-17,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-11-24,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-12-01,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-12-08,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-12-15,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2019-12-22,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2020-01-05,14.0,0.0,0.0,0.0
+Nyankunde,Ituri,2020-01-12,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2020-01-19,7.0,0.0,0.0,0.0
+Nyankunde,Ituri,2020-01-26,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-11-11,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-01-21,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-02-03,6.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-03-24,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-05-05,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-05-12,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-05-19,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-06-16,4.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-06-23,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-06-30,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-07-07,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-07-14,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-07-21,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-07-28,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-08-04,7.0,3.0,3.0,3.0
+Nyiragongo,North Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-08-25,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Nyiragongo,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-08-20,8.0,1.0,1.0,1.0
+Oicha,North Kivu,2018-08-26,6.0,1.0,0.0,1.0
+Oicha,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-11-11,7.0,-1.0,0.0,0.0
+Oicha,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-11-26,7.0,2.0,2.0,2.0
+Oicha,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2018-12-10,7.0,3.0,3.0,3.0
+Oicha,North Kivu,2018-12-16,6.0,1.0,1.0,1.0
+Oicha,North Kivu,2018-12-25,9.0,3.0,3.0,3.0
+Oicha,North Kivu,2019-01-01,7.0,6.0,6.0,6.0
+Oicha,North Kivu,2019-01-06,5.0,6.0,6.0,6.0
+Oicha,North Kivu,2019-01-14,8.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-01-21,7.0,3.0,3.0,3.0
+Oicha,North Kivu,2019-01-28,7.0,2.0,2.0,2.0
+Oicha,North Kivu,2019-02-03,6.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-02-10,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-03-03,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-03-24,7.0,2.0,2.0,2.0
+Oicha,North Kivu,2019-03-31,7.0,6.0,6.0,6.0
+Oicha,North Kivu,2019-04-07,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-05-05,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-05-12,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-05-19,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-06-16,4.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-06-23,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-06-30,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-07-07,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-07-14,7.0,3.0,3.0,3.0
+Oicha,North Kivu,2019-07-21,7.0,6.0,5.0,6.0
+Oicha,North Kivu,2019-07-28,7.0,-1.0,0.0,0.0
+Oicha,North Kivu,2019-08-04,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-08-25,7.0,3.0,3.0,3.0
+Oicha,North Kivu,2019-09-01,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-09-15,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-09-29,7.0,2.0,2.0,2.0
+Oicha,North Kivu,2019-10-06,7.0,3.0,3.0,3.0
+Oicha,North Kivu,2019-10-13,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-11-17,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-11-24,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-12-08,7.0,1.0,1.0,1.0
+Oicha,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Oicha,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Oicha,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-11-04,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-11-11,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-12-03,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-12-10,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Pinga,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-01-14,8.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-01-21,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-01-28,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-02-03,6.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-02-10,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-02-17,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-03-17,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-03-24,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-03-31,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-04-07,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-04-14,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-04-22,8.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-04-28,6.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-05-05,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-05-12,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-05-19,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-05-26,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-06-02,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-06-16,4.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-06-23,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-06-30,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-07-07,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-07-14,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-07-21,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-07-28,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-08-04,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-08-11,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-08-18,7.0,1.0,1.0,1.0
+Pinga,North Kivu,2019-08-25,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Pinga,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Pinga,North Kivu,2020-01-26,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-08-12,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-08-20,8.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-08-26,6.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-09-02,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-09-09,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-09-16,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-09-23,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-10-02,9.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-10-07,5.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-10-15,8.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-10-21,6.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-10-28,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-11-04,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-11-11,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-11-19,8.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-11-26,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-12-03,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-12-10,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-12-16,6.0,0.0,0.0,0.0
+Rwampara,Ituri,2018-12-25,9.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-01-01,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-01-06,5.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-01-14,8.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-01-21,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-01-28,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-02-03,6.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-02-10,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-02-17,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-02-24,7.0,1.0,1.0,1.0
+Rwampara,Ituri,2019-03-03,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-03-10,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-03-17,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-03-24,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-03-31,7.0,1.0,0.0,1.0
+Rwampara,Ituri,2019-04-07,7.0,-1.0,0.0,0.0
+Rwampara,Ituri,2019-04-14,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-04-22,8.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-04-28,6.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-05-05,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-05-12,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-05-19,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-05-26,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-06-02,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-06-12,10.0,1.0,1.0,1.0
+Rwampara,Ituri,2019-06-16,4.0,4.0,4.0,4.0
+Rwampara,Ituri,2019-06-23,7.0,1.0,1.0,1.0
+Rwampara,Ituri,2019-06-30,7.0,1.0,1.0,1.0
+Rwampara,Ituri,2019-07-07,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-07-14,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-07-21,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-07-28,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-08-04,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-08-11,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-08-18,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-08-25,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-09-01,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-09-08,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-09-15,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-09-22,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-09-29,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-10-06,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-10-13,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-10-20,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-10-27,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-11-03,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-11-10,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-11-17,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-11-24,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-12-01,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-12-08,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-12-15,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2019-12-22,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2020-01-05,14.0,0.0,0.0,0.0
+Rwampara,Ituri,2020-01-12,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2020-01-19,7.0,0.0,0.0,0.0
+Rwampara,Ituri,2020-01-26,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-08-12,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-08-20,8.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-08-26,6.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-09-02,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-09-09,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-09-16,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-09-23,7.0,2.0,1.0,2.0
+Tchomia,Ituri,2018-10-02,9.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-10-07,5.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-10-15,8.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-10-21,6.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-10-28,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-11-04,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-11-11,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-11-19,8.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-11-26,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-12-03,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-12-10,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-12-16,6.0,0.0,0.0,0.0
+Tchomia,Ituri,2018-12-25,9.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-01-01,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-01-06,5.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-01-14,8.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-01-21,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-01-28,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-02-03,6.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-02-10,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-02-17,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-02-24,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-03-03,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-03-10,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-03-17,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-03-24,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-03-31,7.0,-1.0,0.0,0.0
+Tchomia,Ituri,2019-04-07,7.0,1.0,1.0,1.0
+Tchomia,Ituri,2019-04-14,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-04-22,8.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-04-28,6.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-05-05,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-05-12,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-05-19,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-05-26,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-06-02,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-06-12,10.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-06-16,4.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-06-23,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-06-30,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-07-07,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-07-14,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-07-21,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-07-28,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-08-04,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-08-11,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-08-18,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-08-25,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-09-01,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-09-08,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-09-15,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-09-22,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-09-29,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-10-06,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-10-13,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-10-20,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-10-27,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-11-03,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-11-10,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-11-17,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-11-24,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-12-01,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-12-08,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-12-15,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2019-12-22,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2020-01-05,14.0,0.0,0.0,0.0
+Tchomia,Ituri,2020-01-12,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2020-01-19,7.0,0.0,0.0,0.0
+Tchomia,Ituri,2020-01-26,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-08-12,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-08-20,8.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-08-26,6.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-09-02,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-09-09,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-09-16,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-09-23,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-10-02,9.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-10-07,5.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-10-15,8.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-10-21,6.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-10-28,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-11-04,7.0,1.0,1.0,1.0
+Vuhovi,North Kivu,2018-11-11,7.0,1.0,1.0,1.0
+Vuhovi,North Kivu,2018-11-19,8.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-11-26,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-12-03,7.0,3.0,3.0,3.0
+Vuhovi,North Kivu,2018-12-10,7.0,3.0,3.0,3.0
+Vuhovi,North Kivu,2018-12-16,6.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2018-12-25,9.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-01-01,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-01-06,5.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-01-14,8.0,1.0,1.0,1.0
+Vuhovi,North Kivu,2019-01-21,7.0,2.0,0.0,2.0
+Vuhovi,North Kivu,2019-01-28,7.0,-2.0,0.0,0.0
+Vuhovi,North Kivu,2019-02-03,6.0,1.0,1.0,1.0
+Vuhovi,North Kivu,2019-02-10,7.0,2.0,2.0,2.0
+Vuhovi,North Kivu,2019-02-17,7.0,1.0,1.0,1.0
+Vuhovi,North Kivu,2019-02-24,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-03-03,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-03-10,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-03-17,7.0,6.0,6.0,6.0
+Vuhovi,North Kivu,2019-03-24,7.0,8.0,8.0,8.0
+Vuhovi,North Kivu,2019-03-31,7.0,21.0,21.0,21.0
+Vuhovi,North Kivu,2019-04-07,7.0,7.0,7.0,7.0
+Vuhovi,North Kivu,2019-04-14,7.0,16.0,16.0,16.0
+Vuhovi,North Kivu,2019-04-22,8.0,6.0,6.0,6.0
+Vuhovi,North Kivu,2019-04-28,6.0,1.0,1.0,1.0
+Vuhovi,North Kivu,2019-05-05,7.0,1.0,1.0,1.0
+Vuhovi,North Kivu,2019-05-12,7.0,13.0,13.0,13.0
+Vuhovi,North Kivu,2019-05-19,7.0,1.0,1.0,1.0
+Vuhovi,North Kivu,2019-05-26,7.0,3.0,3.0,3.0
+Vuhovi,North Kivu,2019-06-02,7.0,2.0,2.0,2.0
+Vuhovi,North Kivu,2019-06-12,10.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-06-16,4.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-06-23,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-06-30,7.0,2.0,2.0,2.0
+Vuhovi,North Kivu,2019-07-07,7.0,2.0,2.0,2.0
+Vuhovi,North Kivu,2019-07-14,7.0,1.0,1.0,1.0
+Vuhovi,North Kivu,2019-07-21,7.0,3.0,3.0,3.0
+Vuhovi,North Kivu,2019-07-28,7.0,2.0,2.0,2.0
+Vuhovi,North Kivu,2019-08-04,7.0,6.0,6.0,6.0
+Vuhovi,North Kivu,2019-08-11,7.0,2.0,2.0,2.0
+Vuhovi,North Kivu,2019-08-18,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-08-25,7.0,1.0,1.0,1.0
+Vuhovi,North Kivu,2019-09-01,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-09-08,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-09-15,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-09-22,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-09-29,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-10-06,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-10-13,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-10-20,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-10-27,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-11-03,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-11-10,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-11-17,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-11-24,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-12-01,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-12-08,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-12-15,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2019-12-22,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2020-01-05,14.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2020-01-12,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2020-01-19,7.0,0.0,0.0,0.0
+Vuhovi,North Kivu,2020-01-26,7.0,0.0,0.0,0.0

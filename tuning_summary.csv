@@ -1,0 +1,14 @@
+model,grid_size,selected,val_rmse,seeds
+SES,9,alpha=0.6,5.191174420458614,-
+Moving average,3,window=3,5.443932261466242,-
+Persistence,1,no parameters,5.672377109199062,-
+NatShare,1,no parameters (train-period zone shares),7.118818374342037,-
+NatAR+trainShare,1,ridge alpha=1 fixed,7.059917654479509,-
+NatAR+recentShare,1,ridge alpha=1 fixed; share over last 4 periods,5.433540745219577,-
+ARIMA,1,"order (2,1,1) fixed; parameters fitted on training periods",5.524830004828149,-
+XGBoost,6,"{'n_estimators': 400, 'max_depth': 4, 'learning_rate': 0.03, 'min_child_weight': 5, 'subsample': 0.9, 'colsample_bytree': 0.9}",4.8401745404595475,1
+Ridge (pooled),6,alpha=0.1,5.036404263128437,-
+LSTM,4,"{'h': 64, 'dropout': 0.2, 'lr': 0.003, 'wd': 0.0001}",4.806867599487305,5
+GCN,6,"{'h1': 64, 'h2': 32, 'dropout': 0.5, 'lr': 0.003, 'wd': 0.001}",4.669177532196045,5
+GAT,8,"{'h': 16, 'heads': 4, 'dropout': 0.5, 'lr': 0.005, 'wd': 0.001}",4.590193748474121,5
+ST-GCN,6,"{'gcn_h': 16, 'gru_h': 16, 'dropout': 0.2, 'lr': 0.01, 'wd': 0.0001}",4.83911657333374,5
