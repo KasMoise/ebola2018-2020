@@ -1,4 +1,4 @@
-# Ebola GNN Forecasting (v10)
+# Ebola GNN Forecasting
 
 One-step and multi-step forecasting of Ebola cases by health zone in the DRC (August 2018 to January 2020), comparing graph neural networks with statistical and machine learning baselines under graph ablations.
 
@@ -92,4 +92,4 @@ The two preparation cells are skipped when their output files already exist. Del
 
 ## Author
 
-Moses, PhD candidate in Artificial Intelligence, Université de l'Assomption au Congo (UAC), Butembo.
+Kambale Kasambya Moïse, Université de l'Assomption au Congo (UAC), Butembo, DRC.
