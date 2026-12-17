@@ -55,7 +55,7 @@ pip install numpy pandas scipy scikit-learn networkx matplotlib \
 
 1. Place `dataonly_ebolaDRC.csv` in the notebook folder.
 2. If `zone_adjacency.csv` does not exist, download the health-zone shapefile from [HDX](https://data.humdata.org/dataset/drc-health-data) and set `SHP_PATH`.
-3. Run all cells of `Ebola_xai_v10.ipynb` in order.
+3. Run all cells of `Ebola_xai_v10Fig.ipynb` in order.
 
 The two preparation cells are skipped when their output files already exist. Delete those files to rebuild them. In the rolling-origin section, set `ROLL_NOEDGE` and `ROLL_SHUFFLED` to `False` to shorten the run.
 
